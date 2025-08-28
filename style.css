@@ -1,0 +1,34 @@
+/*.highlight{
+    background-image: url(bgdesert.jpg);
+    border: 3px solid black;
+}*/
+.box{
+    border: 4px solid blue;
+    padding: 10px;
+}
+.h11{
+    color: navy;
+    margin-left: 20px;
+   
+}
+.bg1{
+    background-color: dodgerblue; text-align: center; color: white; font-family:courier New;
+}
+.bg2{
+    background-color: tomato; color: white; padding: 15px; font-family:courier New;
+}
+.bd1{
+    border:2px solid tomato;
+}
+.bd2{
+    border: 2px solid dodgerblue;
+}
+.bd3{
+    border: 2px solid violet;
+}
+.tb1{
+    background-color: rgb(83, 191, 83);
+}
+.tb2{
+    background-color: rgb(246, 246, 70);
+}
